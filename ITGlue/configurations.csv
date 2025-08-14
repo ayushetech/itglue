@@ -1,0 +1,23 @@
+id,organization,name,archived,configuration_type,configuration_status,hostname,primary_ip,default_gateway,mac_address,serial_number,asset_tag,manufacturer,model,operating_system,operating_system_notes,position,notes,installed_at,installed_by,purchased_at,purchased_by,warranty_expires_at,contact,location,configuration_interfaces
+70813248,ETech 7,ET7H001,No,Server,Active,,,,,5QMT4V1,963ef2be-15e0-2177-443d-a737cbe620c9,,,,,,,12/12/24,Datto RMM,,,,,ETech 7,
+70813252,ETech 7,ET7H003,No,Server,Active,,,,,MXQ713010N,de0f5e22-bf1e-ad48-51a7-f579602f7677,,,,,,,12/24/24,Datto RMM,,,,,ETech 7,
+70813247,ETech 7,ET7vAutomate,No,Server,Active,,,,,9660-6895-8962-9841-7107-7047-55,c1a01c50-88f2-3b12-fc33-6a70df7343de,,,,,,,12/12/24,Datto RMM,,,,,ETech 7,
+75587474,ETech 7,ET7vAutomate,No,dtc-servers,,ET7vAutomate,,,,,,,,,,,,,,,,,,,"[{""name"":null,""ip_address"":""10.40.201.171"",""notes"":null,""primary"":false,""mac_address"":null,""port"":null},{""name"":null,""ip_address"":null,""notes"":null,""primary"":false,""mac_address"":""00:15:5d:00:f8:02"",""port"":null}]"
+73039292,ETech 7,ET7vDC01,No,Server,Active,,,,,1873-2014-7494-7574-1513-1946-74,a03a7673-7ed5-bb50-fd71-b13b9d2d1cf2,,,,,,,12/12/24,Datto RMM,,,,,ETech 7,
+74289789,ETech 7,ET7VDev,No,Workstation,Active,,,,,9267-5113-3087-2973-3353-7194-59,c0505a42-a20b-af9a-3ded-51713eb2c384,,,,,,,5/2/25,Datto RMM,,,,,ETech 7,
+75587475,ETech 7,ET7VDev,No,dtc-essentials,,ET7VDev,,,,,,,,,,,,,,,,,,,"[{""name"":null,""ip_address"":""10.40.201.171"",""notes"":null,""primary"":false,""mac_address"":null,""port"":null},{""name"":null,""ip_address"":null,""notes"":null,""primary"":false,""mac_address"":""00:15:5d:00:f8:09"",""port"":null}]"
+70813242,ETech 7,ET7VSCREENCONNECT,No,Server,Active,,,,,5445-3250-4523-8764-2886-6149-32,9205f512-9c5c-33b2-c06a-4caab59a289f,,,,,,,12/11/24,Datto RMM,,,,,ETech 7,
+75587476,ETech 7,ET7VSCREENCONNECT,No,dtc-essentials,,ET7VSCREENCONNECT,,,,,,,,,,,,,,,,,,,"[{""name"":null,""ip_address"":""10.40.201.171"",""notes"":null,""primary"":false,""mac_address"":null,""port"":null},{""name"":null,""ip_address"":null,""notes"":null,""primary"":false,""mac_address"":""00:15:5d:00:f8:04"",""port"":null}]"
+70813243,ETech 7,ET7W0003,No,Workstation,Active,,,,,MJ0500KG,864882e0-eac0-d3cd-6e24-410b954e4e4a,,,,,,,12/11/24,Datto RMM,,,,,ETech 7,
+70813246,ETech 7,ET7W001,No,Workstation,Active,,,,,System Serial Number,5bc40086-d1a3-0a26-3447-8c2291605787,,,,,,,12/12/24,Datto RMM,,,,Emil Isanov,ETech 7,
+70813253,ETech 7,ET7W0028,No,Workstation,Active,,,,,R2S0MD00014J,cfdbcfaa-72fa-1e6e-f3ff-27619e3a9db5,,,,,,,12/24/24,Datto RMM,,,,,ETech 7,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
