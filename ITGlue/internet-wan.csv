@@ -1,0 +1,24 @@
+id,organization,Provider,Link Type,Primary ISP,Location(s),SLA,Account Number and Contact Details,Login,Monthly Fee,Upload Speed (Mbps),Download Speed (Mbps),Router/Firewall,IP Address(es),archived
+97407958,641 Productions,Verizon,Ethernet,Yes,641 Productions,,,,,500.00,500.00,,<div>162.83.231.127<br></div><div><div><br></div><div>Subnet Mask</div><p>255.255.255.0</p><p><br></p><div>Gateway(s)</div><p>162.83.231.1</p><p><br></p><div>DNS Servers</div><p>68.237.161.12</p></div>,No
+109930287,Arbie,Verizon Fios,Ethernet,Yes,Primary Address,,,,,,,,,No
+109930429,Beth Gavriel,Verizon Fios,Ethernet,Yes,Beth Gavriel,,,,,500.00,500.00,,<div>71.105.100.178</div><div><div><br></div><div>Subnet Mask</div><p>255.255.255.0</p><p><br></p><div>Gateway(s)</div><p>71.105.100.1</p><p><br></p><div>DNS Servers</div><p>8.8.8.8<br></p><p>8.8.4.4</p></div>,No
+114292687,Boris M Tax,Verizon,Ethernet,Yes,Boris M Tax,Best Effort,800-837-4966,,,1000.00,1000.00,,,No
+117328868,Clinton Medical,Optimum Online,Ethernet,No,Primary Address,,,,,50.00,500.00,UDM Pro,<div>IP Range:<br></div><div><table><tbody><tr><td><div>10.0.0.6 - 10.0.0.254</div></td><td><br></td></tr></tbody></table></div>,No
+117667227,Empire Dental Care,Google,Ethernet,No,Empire Dental Care,,,,,50.00,500.00,USG-3P,,No
+116495999,Empire Square Group,Spectrum,Ethernet,Yes,Primary Address,,,,,25.00,300.00,UDM Pro,,No
+116500065,Euro Optica Eyewear,Verizon Fios Business,Ethernet,No,Primary Address,,,,,300.00,300.00,UDM Pro,<div>IP Range -&nbsp;192.168.1.6 - 192.168.1.254</div><div>Gateway -&nbsp;71.183.251.1<br></div>,No
+117323363,Gun Hill Dental,Optimum Online,Ethernet,Yes,Primary Address,,,,,50.00,497.00,UDM Pro,<div>IP Range:&nbsp;<table><tbody><tr><td><div>192.168.4.6 - 192.168.4.254</div></td><td><br></td></tr></tbody></table></div>,No
+117348352,Hillside Dental,Optimum Online,Ethernet,Yes,Primary Address,,,,,140.00,190.00,USG-3P,<div>IP Range:</div><div><table><tbody><tr><td><div>192.168.0.6 - 192.168.0.254</div></td><td><br></td></tr></tbody></table></div>,No
+117361966,Hollis Dental,Spectrum,Ethernet,Yes,Primary Address,,,,,11.00,380.00,UDM Pro,<table><tbody><tr><td><div>192.168.2.6 - 192.168.2.254</div></td><td><br></td></tr></tbody></table>,No
+118202161,Innovative Dental,Optimum Online,Ethernet,Yes,Innovative Dental,,,,,50.00,500.00,UDM Pro,<table><tbody><tr><td><div>192.168.1.6 - 192.168.1.254</div></td><td><br></td></tr></tbody></table>,No
+117663555,Jacobs PC,Pilot Fiber,Ethernet,Yes,Jacobs PC,,,,,500.00,500.00,UDM Pro,<div>192.168.1.6 - 192.168.1.254</div>,No
+118203626,Jennifer Furniture,Carle Place Optimum Online,Ethernet,Yes,Jennifer Furniture Carle Place,,,,,43.00,230.00,Jennifer CarlePlace,,No
+118460956,Law Office of Nathan Pinkhasov,Verizon Fios,Ethernet,Yes,Primary Address,,,,,900.00,900.00,UDM Pro,<table><tbody><tr><td><div>192.168.1.6 - 192.168.1.254</div></td><td><br></td></tr></tbody></table>,No
+117650074,Leviev,Spectrum Business,Ethernet,No,Leviev Diamonds,,,,,35.00,800.00,UDM Pro,<div>192.168.0.6 - 192.168.0.252</div>,No
+118470877,Malachite Group,Optimum Online,Ethernet,Yes,Primary Address,,,,,35.00,140.00,UDM Pro,<table><tbody><tr><td><div>192.168.1.6 - 192.168.1.254</div></td><td><br></td></tr></tbody></table>,No
+116507694,MiDoctor Health,Verizon Fios Business,Ethernet,Yes,MiDoctor Health Hells Kitchen,,,,,19.00,347.00,MIDOC-HK,,No
+116509756,MiDoctor Health,Spectrum Business,Ethernet,Yes,MiDoctor Health Upper East Side,,,,,36.00,662.00,MIDOC-UES,,No
+116180135,Modern Dental,Google LLC,Ethernet,Yes,Primary Address,,,,,300.00,300.00,USG-3P,<div>IP Range: 10.1.1.100 - 10.1.1.254</div><div>Subnet Mask: 255.55.255.0</div>,No
+118505292,N and J Homecare,Verizon Fios,Ethernet,Yes,Primary Address,,,,,1000.00,1000.00,UDM Pro,<table><tbody><tr><td><div>192.168.1.6 - 192.168.1.254</div></td><td><br></td></tr></tbody></table>,No
+118511093,Riverview Dental Care,Verizon Fios,Ethernet,Yes,Riverview Dental Care,,,,,344.00,307.00,UDM Pro,<table><tbody><tr><td><div>192.168.1.6 - 192.168.1.254</div></td><td><br></td></tr></tbody></table>,No
+117315834,Somerset Partners,Optimum,Ethernet,Yes,Somerset Partners,,,,,50.00,200.00,USG-3P,<div><div>IP Range:&nbsp;<br></div><table><tbody><tr><td><div>10.0.2.6 - 10.0.2.254<br></div></td></tr></tbody></table></div>,No

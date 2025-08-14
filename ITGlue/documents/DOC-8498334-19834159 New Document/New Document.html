@@ -1,0 +1,67 @@
+<div class='text-section scrollable'>
+<h1 id="id-f78acb4b-e07e-4ab2-b936-a1c3f05a492d">Managing User Access in Open Dental</h1><p><strong>Article ID:</strong> KB-OD-001<br><strong>Last Updated:</strong> June 6, 2025<br><strong>Category:</strong> System Administration<br><strong>Applies To:</strong> Open Dental Software</p><h2 id="id-4df26859-2933-4120-ad64-513f905a31ab">Overview</h2><p>This article explains how to modify user access permissions in Open Dental, with focus on the most common task of adding or removing administrative access.</p><h2 id="id-fc6e8be2-c0a9-489c-a941-ae0f6d7d0fc4">Prerequisites</h2><ul>
+<li>Administrative access to Open Dental</li>
+<li>User account must already exist in the system</li>
+</ul><h2 id="id-e0b8afd2-a8c7-403b-9cc2-f62d975f09f1">Quick Steps for Admin Access Changes</h2><h3 id="id-a207d8d0-73b3-40d2-94c8-8c713a630e40">Adding Admin Access</h3><ol>
+<li>Navigate to <strong>Setup</strong> → <strong>Security</strong> → <strong>User Setup</strong>
+</li>
+<li>Select the target user from the list</li>
+<li>Click <strong>Edit</strong> (or double-click the user)</li>
+<li>In the <strong>Security Groups</strong> section, add the user to the <strong>Admin</strong> group</li>
+<li>Click <strong>OK</strong> to save changes</li>
+<li>User must log out and back in for changes to take effect</li>
+</ol><h3 id="id-42961050-8b27-4327-89c6-2438bcfabf84">Removing Admin Access</h3><ol>
+<li>Follow steps 1-3 above</li>
+<li>Remove the user from the <strong>Admin</strong> security group</li>
+<li>Assign appropriate alternative group (Front Desk, Clinical Staff, etc.)</li>
+<li>Click <strong>OK</strong> to save changes</li>
+<li>User must log out and back in for changes to take effect</li>
+</ol><h2 id="id-f361a38b-2b6e-4c60-b699-2b43a02c9fc5">Complete User Access Management</h2><h3 id="id-86d41513-d327-4ecc-b4e4-cf1bf0738a60">Accessing User Security Settings</h3><ol>
+<li>
+<strong>Setup Menu</strong> → <strong>Security</strong> → <strong>User Setup</strong>
+</li>
+<li>Select the user to modify</li>
+<li>Click <strong>Edit</strong> or double-click on the user</li>
+</ol><h3 id="id-d86834d8-c991-4c56-afce-6a016443c1f4">Permission Management Methods</h3><p><strong>Method 1: Security Groups (Recommended)</strong></p><ul>
+<li>Assign users to pre-configured security groups</li>
+<li>Available groups typically include:<ul>
+<li>Admin (full system access)</li>
+<li>Doctor (clinical and limited admin access)</li>
+<li>Hygienist (clinical access)</li>
+<li>Front Desk (scheduling and patient management)</li>
+<li>Financial (billing and payment processing)</li>
+</ul>
+</li>
+</ul><p><strong>Method 2: Individual Permissions</strong></p><ul>
+<li>Access via <strong>Permissions</strong> tab in user edit window</li>
+<li>Manually check/uncheck specific permissions</li>
+<li>Use only when security groups don't meet specific needs</li>
+</ul><h3 id="id-a9876ec8-4fee-4bb2-9971-a3a85372f92b">Key Permission Categories</h3><ul>
+<li>
+<strong>Clinical Access</strong>: Chart notes, treatment plans, procedures</li>
+<li>
+<strong>Financial Access</strong>: Payment posting, insurance claims, reports</li>
+<li>
+<strong>Administrative Access</strong>: User management, system settings, database tools</li>
+<li>
+<strong>Patient Management</strong>: Demographics, scheduling, communications</li>
+</ul><h2 id="id-30b5abed-3642-413c-8dbb-44d51a7564db">Important Notes</h2><ul>
+<li>Permission changes require user to log out and back in</li>
+<li>Test permission changes with affected user account</li>
+<li>Document all permission changes for audit purposes</li>
+<li>Some features require multiple related permissions to function properly</li>
+<li>Menu location may vary by Open Dental version (older versions: <strong>File</strong> → <strong>Security</strong>)</li>
+</ul><h2 id="id-e8046422-d244-4448-a801-79297cec1a03">Troubleshooting</h2><ul>
+<li>
+<strong>User can't access expected features</strong>: Verify all related permissions are enabled</li>
+<li>
+<strong>Changes not taking effect</strong>: Confirm user has logged out and back in</li>
+<li>
+<strong>Can't find Security menu</strong>: Check user has administrative privileges</li>
+</ul><h2 id="id-a7dc3823-ab75-45b8-bc5b-e16d8f151962">Related Articles</h2><ul>
+<li>KB-OD-002: Creating New Users in Open Dental</li>
+<li>KB-OD-003: Security Group Configuration</li>
+<li>KB-OD-004: Password Reset Procedures</li>
+</ul><hr><p><em>For additional support, contact IT Help Desk or refer to Open Dental documentation.</em></p>
+</div>
+

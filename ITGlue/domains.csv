@@ -1,0 +1,75 @@
+id,organization,name,notes,expires_on
+1648534,Absolute Footcare,absolutefootcareny.com,"DNS Records
+A
+216.239.34.21
+
+216.239.36.21
+
+216.239.38.21
+
+216.239.32.21
+
+AAAA
+Not Found
+
+MX
+alt2.aspmx.l.google.com.
+
+aspmx4.googlemail.com.
+
+aspmx5.googlemail.com.
+
+aspmx.l.google.com.
+
+aspmx2.googlemail.com.
+
+aspmx3.googlemail.com.
+
+alt1.aspmx.l.google.com.
+
+NS
+ns75.domaincontrol.com.
+
+ns76.domaincontrol.com.
+
+TXT
+v=spf1 include:_spf.google.com ?all
+
+google-site-verification=mSzy0tcjoAZJyuU76XqQvST6Vhd2PymOVefpka0O5m4
+
+SOA
+name: absolutefootcareny.com.
+
+origin: ns75.domaincontrol.com.
+
+WhoIs
+
+Registrar
+GoDaddy.com, LLC
+Domain Created
+2019-08-02
+Domain Updated
+2024-07-26
+Domain Expires
+2025-08-02
+Domain Name: ABSOLUTEFOOTCARENY.COM
+Registry Domain ID: 2419556651_DOMAIN_COM-VRSN
+Registrar WHOIS Server: whois.godaddy.com
+Registrar URL: http://www.godaddy.com
+Updated Date: 2024-07-26T20:57:09Z
+Creation Date: 2019-08-02T20:55:31Z
+Registry Expiry Date: 2025-08-02T20:55:31Z
+Registrar: GoDaddy.com, LLC
+Registrar IANA ID: 146
+Registrar Abuse Contact Email: abuse@godaddy.com
+Registrar Abuse Contact Phone: 480-624-2505
+Domain Status: clientDeleteProhibited https://icann.org/epp#clientDeleteProhibited
+Domain Status: clientRenewProhibited https://icann.org/epp#clientRenewProhibited
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Domain Status: clientUpdateProhibited https://icann.org/epp#clientUpdateProhibited
+Name Server: NS75.DOMAINCONTROL.COM
+Name Server: NS76.DOMAINCONTROL.COM
+DNSSEC: unsigned
+URL of the ICANN Whois Inaccuracy Complaint Form: https://www.icann.org/wicf/",2026-08-02
+1610211,Foster Reeve,fraplaster.com,,2026-05-01
+1609050,Jacobs PC,jacobspc.com,,2026-02-07

@@ -1,0 +1,13 @@
+Convert Windows Server 2022 Evaluation to Windows Server 2022 Standard:
+
+dism /online /set-edition:ServerStandard /productkey:VDYBN-27WPP-V4HQT-9VMD4-VMK7H /accepteula
+
+ 
+
+ 
+
+After running the appropriate command through CMD. You need to restart the computer first for it to take effect.
+Once the server has rebooted. Open up again CMD with admin rights and use slmgr –upk command to uninstall PK.
+After uninstalling the PK, run slmgr.vbs –ipk xxxxx-xxxxx-xxxxx-xxxxx (wherein “x” is their PK) to install their PK.
+After installing their PK, close CMD and open up the run window (windows+r) then type slui 4 to get the IID.
+After gathering the IID from the customer, generate a Confirmation ID to activate the server.

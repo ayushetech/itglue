@@ -1,0 +1,36 @@
+id,organization,Name,Subnet,Location,Firewall,Switch(es),Servers,NAT,Network Diagram,Floor Plans/Photos,DHCP Scope,DHCP Server,VLAN(s),archived
+114286402,Beth Gavriel,Beth Gavriel Network,192.168.168.0/23,Beth Gavriel,,,,,,,192.168.168.168 | 192.168.168.169 - 192.168.169.254,,,No
+117330490,Clinton Medical,Default,10.0.0.0/24,Primary Address,UDM Pro,,,,,,10.0.0.6 - 10.0.0.254,,,No
+117667863,Empire Dental Care,Default,192.168.3.0/24,Empire Dental Care,USG-3P,,,,,,192.168.3.100 - 192.168.3.254,,,No
+116496670,Empire Square Group,Default,10.10.10.0/24,Primary Address,UDM Pro,USW Pro 24,,,,,10.10.10.6 - 10.10.10.254,,,No
+116497267,Empire Square Group,VoIP,10.0.3.0/24,Primary Address,UDM Pro,USW Pro 24,,,,,10.0.3.100 - 10.0.3.150,,30,No
+116497410,Empire Square Group,OfficeLAN,10.102.22.0/24,Primary Address,UDM Pro,USW Pro 24,,,,,10.102.22.10 - 10.102.22.200,,10,No
+114361513,Foster Reeve,FRA,192.168.222.1/24,Primary Address,,,,,,,,,,No
+117324180,Gun Hill Dental,Default,192.168.4.0/24,Primary Address,UDM Pro,,,,,,192.168.4.6 - 192.168.4.254,,,No
+117348383,Hillside Dental,Default,192.168.0.0/24,Primary Address,USG-3P,,,,,,192.168.0.6 - 192.168.0.254,,,No
+117362822,Hollis Dental,Default,192.168.2.0/24,Primary Address,UDM Pro,,,,,,192.168.2.6 - 192.168.2.254,,,No
+117362848,Hollis Dental,DentalGroupNY-GuestLAN,10.10.10.0/24,Primary Address,UDM Pro,,,,,,10.10.10.6 - 10.10.10.254,,10,No
+118202328,Innovative Dental,Office LAN,192.168.1.0/24,Innovative Dental,UDM Pro,,,,,,192.168.1.6 - 192.168.1.254,,,No
+117664028,Jacobs PC,Default,192.168.1.0/24,Jacobs PC,UDM Pro,,,,,,192.168.1.6 - 192.168.1.254,,,No
+118203681,Jennifer Furniture,Default,192.168.1.0/24,Jennifer Furniture Carle Place,Jennifer CarlePlace,,,,,,192.168.1.6 - 192.168.1.254,,1,No
+118203732,Jennifer Furniture,Guests,192.168.10.0/24,Jennifer Furniture Carle Place,Jennifer CarlePlace,,,,,,192.168.10.6 - 192.168.10.254,,10,No
+118463124,Law Office of Nathan Pinkhasov,Lan_Office,192.168.1.0/24,Primary Address,UDM Pro,,,,,,192.168.1.6 - 192.168.1.254,,,No
+118464297,Law Office of Nathan Pinkhasov,Pinklawguest,192.168.2.0/24,Primary Address,UDM Pro,,,,,,192.168.2.6 - 192.168.2.254,,2,No
+118464328,Law Office of Nathan Pinkhasov,Pinklawguest2,192.168.3.0/24,Primary Address,UDM Pro,,,,,,192.168.3.6 - 192.168.3.254,,3,No
+117659031,Leviev,Default,192.168.0.0/24,Leviev Diamonds,UDM Pro,,,,,,192.168.0.6 - 192.168.0.252,,,No
+118471202,Malachite Group,Default,192.168.1.0/24,Primary Address,UDM Pro,,,,,,192.168.1.6 - 192.168.1.254,,,No
+116507828,MiDoctor Health,Default,10.0.1.0/24,MiDoctor Health Hells Kitchen,MIDOC-HK,,,,,,10.0.1.2 - 10.0.1.254,,,No
+116507896,MiDoctor Health,MDH_Staff-Ext,192.168.9.0/24,MiDoctor Health Hells Kitchen,MIDOC-HK,,,,,,192.168.9.6 - 192.168.9.254,,2,No
+116507982,MiDoctor Health,MDUCNET,10.0.2.0/24,MiDoctor Health Hells Kitchen,MIDOC-HK,,,,,,,,3,No
+116508262,MiDoctor Health,MiDoctor-Guests,192.168.3.0/24,MiDoctor Health Hells Kitchen,MIDOC-HK,,,,,,192.168.3.6 - 192.168.3.254,,4,No
+116508382,MiDoctor Health,TVNetwork,192.168.4.0/24,MiDoctor Health Hells Kitchen,MIDOC-HK,,,,,,192.168.4.6 - 192.168.4.254,,5,No
+116508389,MiDoctor Health,Printers,,MiDoctor Health Hells Kitchen,,,,,,,,,6,No
+116509952,MiDoctor Health,MDLAN,10.0.2.0/24,MiDoctor Health Upper East Side,MIDOC-UES,,,,,,10.0.2.2 - 10.0.2.254,,,No
+116510034,MiDoctor Health,MiDoctorGuest,192.168.2.0/24,MiDoctor Health Upper East Side,MIDOC-UES,,,,,,192.168.2.6 - 192.168.2.254,,2,No
+116510059,MiDoctor Health,MDH_Staff,192.168.3.0/24,MiDoctor Health Upper East Side,MIDOC-UES,,,,,,192.168.3.6 - 192.168.3.254,,4,No
+116510099,MiDoctor Health,MDHMobileWiFi,,MiDoctor Health Upper East Side,,,,,,,,,3,No
+116510172,MiDoctor Health,MDHTV,192.168.6.0/24,MiDoctor Health Upper East Side,MIDOC-UES,,,,,,192.168.6.6 - 192.168.6.254,,6,No
+116510223,MiDoctor Health,IOT-EXT,192.168.10.0/24,MiDoctor Health Upper East Side,MIDOC-UES,,,,,,192.168.10.6 - 192.168.10.254,,,No
+118477256,Modern Dental,Default,10.1.1.0/24,Primary Address,USG-3P,,,,,,10.1.1.100 - 10.1.1.254,,,No
+118505868,N and J Homecare,Default,192.168.1.0/24,Primary Address,UDM Pro,,,,,,192.168.1.6 - 192.168.1.254,,,No
+117315850,Somerset Partners,Default,10.0.2.0/24,Somerset Partners,USG-3P,,,,,,10.0.2.6 - 10.0.2.254,,,No
